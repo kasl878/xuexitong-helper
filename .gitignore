@@ -1,0 +1,27 @@
+# Gradle / Android Studio
+.gradle/
+.idea/
+*.iml
+app/build/
+build/
+local.properties
+
+# Local-only data and build output
+.rivet/
+dist/
+*.log
+*.log.*
+
+# Signing keys and local credentials
+keystore/
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+bridge-token.txt
+.bridge-token
+
+# OS files
+.DS_Store
+Thumbs.db
